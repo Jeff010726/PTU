@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+npm-debug.log*
+*.tsbuildinfo
+test-results/
+playwright-report/
+tmp/
+*.log
+*.err.log
+.edge-profile*/
