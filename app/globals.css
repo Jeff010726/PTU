@@ -8,7 +8,8 @@
   --surface: #f4f6f8;
   --warm: #faf9f6;
   --white: #ffffff;
-  --max-width: 1180px;
+  /* Keep the 1920px composition, then expand proportionally up to 2560px. */
+  --max-width: clamp(1180px, 61.46vw, 1574px);
   --shadow: 0 18px 50px rgba(16, 24, 40, 0.11);
 }
 
@@ -3270,6 +3271,232 @@ a.contactCard:hover {
   border-top: 1px solid #252930;
   color: #777f89;
   font-size: 11px;
+}
+
+/* 1920px is the reference composition. Give 2K displays a dedicated scale
+   instead of leaving the whole interface inside the original 1180px frame. */
+@media (min-width: 2200px) {
+  body {
+    font-size: 18px;
+  }
+
+  h1 { font-size: 76px; }
+  h2 { font-size: 50px; }
+  h3 { font-size: 24px; }
+
+  .eyebrow {
+    margin-bottom: 21px;
+    font-size: 15px;
+  }
+
+  .button {
+    min-height: 60px;
+    gap: 11px;
+    padding: 0 27px;
+  }
+
+  .buttonCompact {
+    min-height: 50px;
+    padding: 0 21px;
+    font-size: 16px;
+  }
+
+  .headerInner {
+    height: 88px;
+  }
+
+  .brand {
+    gap: 12px;
+    min-width: 190px;
+  }
+
+  .brandImage {
+    width: 48px;
+    height: 48px;
+  }
+
+  .brandName {
+    font-size: 25px;
+  }
+
+  .desktopNav {
+    gap: 39px;
+  }
+
+  .navLink {
+    padding: 29px 0;
+    font-size: 16px;
+  }
+
+  .headerHelp {
+    font-size: 16px;
+  }
+
+  .trustSection {
+    padding: 150px 0;
+  }
+
+  .trustHero,
+  .trustHeroContent {
+    min-height: 860px;
+  }
+
+  .trustHeroContent {
+    padding-top: 62px;
+  }
+
+  .trustHeroEyebrow {
+    margin-bottom: 26px;
+    font-size: 15px;
+  }
+
+  .trustHero h1 {
+    margin-bottom: 15px;
+    font-size: 96px;
+  }
+
+  .trustHeroStatement {
+    max-width: 900px;
+    margin-bottom: 24px;
+    font-size: 52px;
+  }
+
+  .trustHeroCopy {
+    max-width: 760px;
+    margin-bottom: 36px;
+    font-size: 21px;
+  }
+
+  .trustHeroAssurance {
+    gap: 10px;
+    margin-top: 22px;
+    font-size: 14px;
+  }
+
+  .trustHeroAssurance svg {
+    width: 19px;
+  }
+
+  .storeButtons {
+    gap: 15px;
+  }
+
+  .storeButton {
+    min-width: 210px;
+    height: 68px;
+    gap: 13px;
+    padding: 0 18px;
+  }
+
+  .storeButton > svg {
+    width: 30px;
+    height: 30px;
+  }
+
+  .storeButton span {
+    font-size: 19px;
+  }
+
+  .storeButton small {
+    font-size: 12px;
+  }
+
+  .trustFactsGrid > div {
+    min-height: 166px;
+    padding: 0 42px;
+  }
+
+  .trustFactsGrid span {
+    font-size: 14px;
+  }
+
+  .trustFactsGrid strong {
+    font-size: 29px;
+  }
+
+  .trustFactsGrid small {
+    margin: 0 0 5px 9px;
+    font-size: 13px;
+  }
+
+  .trustIntroGrid {
+    gap: 125px;
+  }
+
+  .trustIntroGrid h2,
+  .realLifeHeading h2,
+  .transparencyHeader h2,
+  .processEditorialHeader h2 {
+    font-size: 57px;
+  }
+
+  .trustIntroGrid h2 {
+    max-width: 800px;
+  }
+
+  .trustIntroCopy {
+    padding-top: 34px;
+  }
+
+  .trustIntroCopy p {
+    margin-bottom: 30px;
+    font-size: 20px;
+  }
+
+  .commitmentList {
+    margin-top: 90px;
+  }
+
+  .commitmentRow {
+    min-height: 150px;
+    grid-template-columns: 84px 0.9fr 1.1fr 40px;
+    gap: 36px;
+  }
+
+  .commitmentRow > span,
+  .commitmentRow p {
+    font-size: 16px;
+  }
+
+  .commitmentRow p {
+    max-width: 650px;
+  }
+
+  .realLifeGrid {
+    height: 860px;
+    gap: 20px;
+  }
+
+  .trustProductGrid,
+  .trustProductVisual .phoneStage {
+    min-height: 900px;
+  }
+
+  .trustProductGrid {
+    gap: 125px;
+  }
+
+  .securityEditorial,
+  .securityEditorialImage {
+    min-height: 820px;
+  }
+
+  .finalDownloadSection,
+  .finalDownloadContent {
+    min-height: 680px;
+  }
+
+  .pageHero {
+    padding: 120px 0 112px;
+  }
+
+  .pageHeroGrid {
+    gap: 112px;
+  }
+
+  .pageHeroCopy p {
+    font-size: 22px;
+  }
 }
 
 @media (max-width: 1050px) {
